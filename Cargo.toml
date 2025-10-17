@@ -1,0 +1,25 @@
+[package]
+name = "inventory_api"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+axum = "0.7"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tower = "0.4"
+tower-http = { version = "0.5", features = ["trace", "cors"] }
+tracing = "0.1"
+tracing-subscriber = "0.3"
+uuid = { version = "1", features = ["v4", "serde"] }
+chrono = { version = "0.4", features = ["serde"] }
+sqlx = { version = "0.7", features = ["runtime-tokio-rustls", "postgres", "uuid", "chrono"] }
+utoipa = "4"
+utoipa-swagger-ui = { version = "6", features = ["axum"] }
+env_logger = "0.11"
+dotenv = "0.15"
+anyhow = "1"
+thiserror = "1"
+async-trait = "0.1"
+
